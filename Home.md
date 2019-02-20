@@ -15,8 +15,7 @@ Demonstration - A video demonstration of the entire method.
 # Resources
 
 [Data Merger script](https://github.com/rgriscom/Digital-Notebook-Method/tree/master/Data%20Merger)- The script used in the Digital Notebook Method to combine text and timecode data and output in .EAF, .TextGrid, and .TXT formats.
-
-Demonstration files - Sample audio and text files used in the video demonstration, packaged together with the Data Merger script.
+[Demonstration files](https://github.com/rgriscom/Digital-Notebook-Method/tree/master/Demonstration%20files) - Sample audio and text files used in the video demonstration, packaged together with the Data Merger script.
 
 
 # Contact
