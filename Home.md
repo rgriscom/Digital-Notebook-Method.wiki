@@ -1,4 +1,4 @@
-# Welcome to the Digital Notebook Method wiki!
+# Welcome to the Digital Notebook Method Wiki!
 
 The Digital Notebook Method streamlines the linguistic elicitation session, employing automated and semi-automated processing without the need of high-level programming skills. Through this method, the data are entered digitally, not in a physical notebook, and the output can be immediately incorporated into a database and is ready for archiving.
 
