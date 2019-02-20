@@ -1,8 +1,8 @@
-#Welcome to the Digital Notebook Method wiki!
+# Welcome to the Digital Notebook Method wiki!
 
 The Digital Notebook Method streamlines the linguistic elicitation session, employing automated and semi-automated processing without the need of high-level programming skills. Through this method, the data are entered digitally, not in a physical notebook, and the output can be immediately incorporated into a database and is ready for archiving.
 
-#Documentation
+# Documentation
 Overview - A brief description of the method.
 
 Presentation - A video presentation introducing the method.
@@ -12,14 +12,14 @@ Tutorial - A detailed guide for the entire method.
 Demonstration - A video demonstration of the entire method.
 
 
-#Resources
+# Resources
 
 Data Merger Script - The script used in the Digital Notebook Method to combine text and timecode data and output in .EAF, .TextGrid, and .TXT formats.
 
 Demonstration files - Sample audio and text files used in the video demonstration, packaged together with the Data Merger script.
 
 
-#Contact
+# Contact
 
 Have any questions, comments, or suggestions relating to the Digital Notebook Method? Contact Richard T. Griscom at rgriscom@gmail.com.
 
