@@ -3,7 +3,7 @@
 The Digital Notebook Method streamlines the linguistic elicitation session, employing automated and semi-automated processing without the need of high-level programming skills. Through this method, the data are entered digitally, not in a physical notebook, and the output can be immediately incorporated into a database and is ready for archiving.
 
 # Documentation
-Overview - A brief description of the method.
+[Overview](https://github.com/rgriscom/Digital-Notebook-Method/blob/master/Digital%20Notebook%20Method%20Overview.pdf) - A brief description of the method.
 
 Presentation - A video presentation introducing the method.
 
