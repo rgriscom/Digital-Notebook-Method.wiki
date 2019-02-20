@@ -7,14 +7,14 @@ The Digital Notebook Method streamlines the linguistic elicitation session, empl
 
 Presentation - A video presentation introducing the method.
 
-Tutorial - A detailed guide for the entire method.
+[Tutorial](https://github.com/rgriscom/Digital-Notebook-Method/blob/master/Digital%20Notebook%20Method%20Tutorial%20.pdf) - A detailed guide for the entire method.
 
 Demonstration - A video demonstration of the entire method.
 
 
 # Resources
 
-[Data Merger script](https://github.com/rgriscom/Digital-Notebook-Method/tree/master/Data%20Merger)- The script used in the Digital Notebook Method to combine text and timecode data and output in .EAF, .TextGrid, and .TXT formats.
+[Data Merger script](https://github.com/rgriscom/Digital-Notebook-Method/tree/master/Data%20Merger) - The script used in the Digital Notebook Method to combine text and timecode data and output in .EAF, .TextGrid, and .TXT formats.
 
 [Demonstration files](https://github.com/rgriscom/Digital-Notebook-Method/tree/master/Demonstration%20files) - Sample audio and text files used in the video demonstration, packaged together with the Data Merger script.
 
