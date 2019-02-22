@@ -7,7 +7,7 @@ The Digital Notebook Method streamlines the linguistic elicitation session, empl
 
 [Presentation](https://youtu.be/CH3VPcevimA) - A video presentation introducing the method.
 
-[Demonstration](https://www.youtube.com/watch?v=NzCEfEZK4fw&feature=youtu.be) - A video demonstration of the entire method.
+[Demonstration](https://www.youtube.com/watch?v=NzCEfEZK4fw&feature=youtu.be) - A video demonstration of the data processing stage of the method.
 
 
 # Resources
