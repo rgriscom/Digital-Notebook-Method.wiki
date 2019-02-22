@@ -5,7 +5,7 @@ The Digital Notebook Method streamlines the linguistic elicitation session, empl
 # Documentation
 [Overview](https://github.com/rgriscom/Digital-Notebook-Method/blob/master/Digital%20Notebook%20Method%20Overview.pdf) - A brief description of the method.
 
-Presentation - A video presentation introducing the method.
+[Presentation](https://youtu.be/CH3VPcevimA) - A video presentation introducing the method.
 
 [Demonstration](https://www.youtube.com/watch?v=NzCEfEZK4fw&feature=youtu.be) - A video demonstration of the entire method.
 
