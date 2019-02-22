@@ -9,7 +9,7 @@ Presentation - A video presentation introducing the method.
 
 [Tutorial](https://github.com/rgriscom/Digital-Notebook-Method/blob/master/Digital%20Notebook%20Method%20Tutorial%20.pdf) - A detailed guide for the entire method.
 
-Demonstration - A video demonstration of the entire method.
+[Demonstration](https://www.youtube.com/watch?v=NzCEfEZK4fw&feature=youtu.be) - A video demonstration of the entire method.
 
 
 # Resources
